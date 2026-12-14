@@ -1,0 +1,15 @@
+spring:
+  main:
+    banner-mode: 'off'
+  jmx:
+    enabled: false
+
+springdoc:
+  api-docs:
+    enabled: false
+  swagger-ui:
+    enabled: false
+
+logging:
+  level:
+    org.springframework.jdbc.core: WARN

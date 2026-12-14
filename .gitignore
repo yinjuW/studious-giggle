@@ -1,0 +1,31 @@
+# Build output
+/target/
+**/target/
+**/dist/
+
+# Frontend dependencies
+**/node_modules/
+
+# Runtime uploads and local data
+/uploads/
+**/uploads/
+*.log
+
+# Secrets and local overrides
+.env
+.env.*
+!.env.example
+application-local.yml
+
+# IDE and OS files
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.py[cod]
